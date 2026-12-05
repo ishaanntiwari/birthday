@@ -1,0 +1,29 @@
+DEPLOYMENT GUIDE — KEEP THIS URL
+
+1. Sign in to https://github.com or create a free account.
+2. Create a NEW PUBLIC repository named exactly: kanu-birthday
+3. Upload the CONTENTS of this srm-birthday folder into the repository's root.
+   Important: index.html, package.json, vite.config.js, src/, public/, and
+   .github/ must be at the repository root. Do not upload the outer folder
+   as an extra nested directory.
+4. In GitHub, open Settings > Pages.
+5. Under Build and deployment, choose "GitHub Actions" as the source.
+6. Open the Actions tab. The workflow named "Deploy birthday website to GitHub Pages"
+   should run automatically after the files are pushed. Wait until it turns green.
+7. Your website URL will be:
+   https://YOUR-GITHUB-USERNAME.github.io/kanu-birthday/
+
+If it does not deploy automatically, open Actions, select the workflow, and
+click Run workflow.
+
+To update the site later, upload/commit the changed files to the same repository.
+The URL stays the same.
+
+IMPORTANT:
+- Keep the repository public for free GitHub Pages hosting.
+- Do not delete or rename the repository.
+- The site depends on external map tiles (OpenStreetMap/Esri) and Google Fonts,
+  so those parts need internet access.
+- Add your permitted music file as public/kangana.mp3 before deployment.
+- GitHub Pages provides a persistent free URL, but no host can promise lifetime
+  availability forever.
